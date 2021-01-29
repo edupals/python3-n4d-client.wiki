@@ -30,3 +30,16 @@ if (t.valid()):
 
 v = c.MyPlugin.MyMethod()
 ```
+
+Solicitar ticket de maestro:
+
+```
+import n4d.client
+
+master_key = n4d.client.Key.master_key()
+if (master_key.valid()):
+    c = n4d.client.Client(key=master_key)
+    v = c.MyPlugin.MyMethod()
+```
+
+
