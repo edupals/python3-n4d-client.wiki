@@ -31,7 +31,7 @@ if (t.valid()):
 v = c.MyPlugin.MyMethod()
 ```
 
-Solicitar ticket de maestro:
+Solicitar ticket maestro:
 
 ```
 import n4d.client
